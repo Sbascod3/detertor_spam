@@ -2,7 +2,7 @@ import tkinter as tk
 from tkinter import messagebox
 
 def mostrar_mensaje():
-    messagebox.showinfo("Aviso", "Ya has sido trolleado XD")
+    messagebox.showinfo("Me cogi a tu vieja causa", "Ya has sido trolleado XD")
 
 ventana = tk.Tk()
 ventana.title("GUi")
